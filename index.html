@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clínica Ana Estética e Saúde — Beleza com cuidado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;color:#4a3f3a;background:#fdf9f6;line-height:1.7}
+h1,h2,h3{font-family:'Playfair Display',serif;color:#3d2c29}
+.hero{min-height:92vh;display:flex;align-items:center;background:linear-gradient(rgba(253,249,246,.55),rgba(253,249,246,.35)),url('https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=1800&auto=format&fit=crop') center/cover;padding:80px 24px;text-align:center}
+.hero-inner{max-width:820px;margin:0 auto}
+.eyebrow{letter-spacing:.35em;text-transform:uppercase;font-size:12px;color:#b98a7a;margin-bottom:20px}
+.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.08;font-weight:600}
+.hero h1 em{font-style:italic;color:#b98a7a}
+.hero p{font-size:18px;margin:24px auto 36px;max-width:600px;color:#6b5d57}
+.btn{display:inline-block;background:#3d2c29;color:#fff;padding:16px 38px;border-radius:50px;text-decoration:none;font-weight:500;letter-spacing:.03em;transition:.3s}
+.btn:hover{background:#b98a7a}
+.btn.light{background:transparent;color:#3d2c29;border:1px solid #3d2c29;margin-left:12px}
+section{padding:90px 24px;max-width:1150px;margin:0 auto}
+.center{text-align:center}
+.sec-eyebrow{letter-spacing:.3em;text-transform:uppercase;font-size:11px;color:#b98a7a;margin-bottom:14px}
+section h2{font-size:clamp(30px,4.5vw,46px);margin-bottom:18px}
+section .sub{color:#7a6a64;max-width:620px;margin:0 auto 50px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.card{background:#fff;border-radius:18px;padding:36px 30px;box-shadow:0 12px 40px rgba(61,44,41,.07)}
+.card .ico{font-size:28px;margin-bottom:16px}
+.card h3{font-size:22px;margin-bottom:10px}
+.card p{color:#7a6a64;font-size:15px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.split img{width:100%;border-radius:20px;box-shadow:0 24px 60px rgba(61,44,41,.15)}
+@media(max-width:800px){.split{grid-template-columns:1fr}}
+.band{background:#3d2c29;color:#f5ece6;text-align:center;padding:90px 24px}
+.band h2{color:#fff}
+.band p{max-width:640px;margin:0 auto 36px;color:#d8c8c0}
+.band .btn{background:#b98a7a}
+footer{text-align:center;padding:44px 24px;color:#9a8a84;font-size:14px}
+.wpp{position:fixed;right:22px;bottom:22px;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:10}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="hero-inner">
+<p class="eyebrow">Clínica Ana Estética e Saúde</p>
+<h1>Beleza que nasce do <em>cuidado</em></h1>
+<p>Tratamentos estéticos faciais e corporais pensados para você se sentir bem, com atendimento acolhedor e resultados naturais.</p>
+<a class="btn" href="https://wa.me/553188166194?text=Oi!%20Quero%20conhecer%20os%20tratamentos%20da%20Cl%C3%ADnica%20Ana" target="_blank">Agendar pelo WhatsApp</a>
+<a class="btn light" href="#servicos">Ver tratamentos</a>
+</div>
+</header>
+<section class="split">
+<img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?q=80&w=1200&auto=format&fit=crop" alt="Momento de cuidado e bem-estar">
+<div>
+<p class="sec-eyebrow">Sobre nós</p>
+<h2>Um espaço para você se cuidar</h2>
+<p style="color:#7a6a64;margin-bottom:18px">Na Clínica Ana, cada atendimento começa com escuta. Avaliamos sua pele, seus objetivos e indicamos o tratamento mais adequado para o seu momento — sem pressa e sem exageros.</p>
+<p style="color:#7a6a64">Do facial ao corporal, cuidamos de cada detalhe para que sua experiência seja leve, confortável e com resultados que respeitam a sua naturalidade.</p>
+</div>
+</section>
+<section id="servicos">
+<div class="center"><p class="sec-eyebrow">Tratamentos</p><h2>Nossos serviços</h2><p class="sub">Procedimentos estéticos realizados com técnica, higiene e produtos de qualidade.</p></div>
+<div class="grid">
+<div class="card"><div class="ico">✨</div><h3>Limpeza de Pele</h3><p>Higienização profunda, extração e hidratação para uma pele renovada, luminosa e saudável.</p></div>
+<div class="card"><div class="ico">🌸</div><h3>Tratamentos Faciais</h3><p>Protocolos personalizados para hidratação, viço e uniformidade da pele, conforme a sua necessidade.</p></div>
+<div class="card"><div class="ico">💆‍♀️</div><h3>Estética Corporal</h3><p>Cuidados corporais que ajudam no contorno, na firmeza e no bem-estar do seu corpo.</p></div>
+<div class="card"><div class="ico">🧖‍♀️</div><h3>Massagens e Relaxamento</h3><p>Momentos de pausa para aliviar tensões, reduzir o estresse e renovar suas energias.</p></div>
+<div class="card"><div class="ico">💅</div><h3>Beleza e Cuidado</h3><p>Serviços de estética pensados para realçar sua beleza natural no dia a dia.</p></div>
+<div class="card"><div class="ico">🩺</div><h3>Avaliação Personalizada</h3><p>Primeira conversa para entender suas metas e montar um plano de cuidados sob medida.</p></div>
+</div>
+</section>
+<section>
+<div class="center"><p class="sec-eyebrow">Por que a Clínica Ana?</p><h2>Cuidado em cada etapa</h2><p class="sub">Atendimento humanizado, ambiente acolhedor e atenção aos detalhes do início ao fim.</p></div>
+<div class="grid">
+<div class="card"><h3>Atendimento acolhedor</h3><p>Você é recebida com atenção e orientação clara sobre cada procedimento.</p></div>
+<div class="card"><h3>Resultados naturais</h3><p>Objetivo é realçar a sua beleza, respeitando suas características.</p></div>
+<div class="card"><h3>Agendamento fácil</h3><p>Marque seu horário pelo WhatsApp, de forma rápida e sem complicação.</p></div>
+</div>
+</section>
+<div class="band">
+<h2>Pronta para se cuidar?</h2>
+<p>Fale com a gente pelo WhatsApp e agende sua avaliação. Será um prazer te receber na Clínica Ana.</p>
+<a class="btn" href="https://wa.me/553188166194?text=Oi!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Cl%C3%ADnica%20Ana" target="_blank">Chamar no WhatsApp</a>
+</div>
+<footer>© Clínica Ana Estética e Saúde — Todos os direitos reservados.</footer>
+<a class="wpp" href="https://wa.me/553188166194" target="_blank" aria-label="WhatsApp">💬</a>
+</body>
+</html>
